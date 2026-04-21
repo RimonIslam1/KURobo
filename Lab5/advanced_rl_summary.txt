@@ -1,0 +1,54 @@
+ADVANCED ROBOT STRATEGY SUMMARY
+==================================================
+
+PER CONFIGURATION RESULTS:
+------------------------------------------------------------------------------------------------------------------------
+Map  Start Pos    Objects      Success    Movement     Total    Termination                   
+#    (x,y)        Found/Total  Rate %     Efficiency % Moves    Reason                        
+------------------------------------------------------------------------------------------------------------------------
+1    (62, 22)      1/108       2.3       1.00        100      Unknown                       
+2    (58, 30)      3/138       6.0       3.00        100      Unknown                       
+3    (49, 51)      2/135       5.3       2.00        100      Unknown                       
+4    (48, 60)      5/107       8.6       5.00        100      Unknown                       
+5    (3, 14)       1/128       1.8       1.00        100      Unknown                       
+6    (27, 36)      5/116       23.8      5.00        100      Unknown                       
+7    (26, 64)      7/109       17.9      7.00        100      Unknown                       
+8    (23, 81)     11/133       35.5      11.00       100      Unknown                       
+9    (26, 68)     11/146       22.0      11.00       100      Unknown                       
+10   (56, 2)       3/111       4.8       3.00        100      Unknown                       
+11   (48, 12)      7/117       17.9      7.00        100      Unknown                       
+12   (11, 84)      5/116       13.9      5.00        100      Unknown                       
+13   (58, 10)     11/106       40.7      11.00       100      Unknown                       
+14   (68, 52)     12/123       24.0      12.00       100      Unknown                       
+15   (72, 55)     11/139       25.6      11.00       100      Unknown                       
+16   (23, 85)      9/118       28.1      9.00        100      Unknown                       
+17   (16, 7)       5/124       11.9      5.00        100      Unknown                       
+18   (45, 27)      9/116       32.1      9.00        100      Unknown                       
+19   (40, 1)      11/118       47.8      11.00       100      Unknown                       
+20   (1, 45)       8/136       32.0      8.00        100      Unknown                       
+
+================================================================================
+OVERALL SUMMARY STATISTICS
+================================================================================
+Total Configurations:        20
+Total Objects Available:     2444
+Total Objects Found:         137
+  - True Positives:          137
+Total False Positives:       658
+Total Movements:             2000
+Overall Success Rate:        17.2%
+Overall Error Rate:          82.8%
+Movement Efficiency:         6.85%
+Finding Rate:                6.85% per movement
+
+Termination Reasons:
+  - Unknown: 20 configurations
+
+================================================================================
+PROBABILITY MAP STATISTICS
+================================================================================
+Cells with prob > 0:         6119
+Cells with prob > 0.1:       107
+Cells with prob > 0.5:       0
+Maximum probability:         0.4400
+Average probability:         0.0188
